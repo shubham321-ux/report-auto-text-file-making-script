@@ -1,0 +1,12 @@
+{
+  "name": "myreports",
+  "version": "1.0.0",
+  "description": "this code for write and paste daily task and save it directory .txt file",
+  "main": "report.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,4 @@
+[2025-09-08] Task: this is my new task — Status: done 
+[2025-09-08] Task: this is onother task i have done — Status: done
+[2025-09-08] Task: -filter list based on selected filter in recycler view using api (done) — Status: done
+[2025-09-08] Task: -add cross icon in search view to clear entered text (done) — Status: done
