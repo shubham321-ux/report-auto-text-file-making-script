@@ -143,7 +143,7 @@ async function processChunks(chunks) {
 
   console.log(`\n📝 Total logged: ${totalTasks} task(s)`);
   console.log(`📁 Daily report: ${dailyFile}`);
-  console.log(`📁 Weekly report: ${weekFile}`);
+  console.log(`📁 Weekly reports: ${weekFile}`);
 
   openFile(dailyFile);
   openFile(weekFile);
